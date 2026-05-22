@@ -183,7 +183,7 @@ export const usePageChangeEffectNavigateLocation = () => {
     isDefined(pageLayoutId) &&
     !isPageLayoutLoading &&
     (!isDefined(pageLayoutData?.getPageLayout) ||
-      pageLayoutData.getPageLayout.type !== PageLayoutType.STANDALONE_PAGE)
+      pageLayoutData.getPageLayout.type === PageLayoutType.RECORD_PAGE)
   ) {
     return AppPath.NotFound;
   }
